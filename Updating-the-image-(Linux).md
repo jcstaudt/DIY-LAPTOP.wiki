@@ -1,5 +1,3 @@
-# Updating the image (Linux)
-
 Important! Currently the image upgrade is possible only via a clean install (via SD card). Running "sudo apt upgrade" 
 would lead to unexpected results and problems! Avoid running "apt upgrade"!
 
