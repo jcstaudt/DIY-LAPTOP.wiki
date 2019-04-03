@@ -2,7 +2,7 @@
 
 ## General
 
-* [Where does the name TERES come from?](intro_name-origin.md)
+* [Where does the name TERES come from?](Where-does-the-name-come-from?)
 * [What makes this laptop so different?](intro_what-is-unique.md)
 * [Why does open-source matter so much?](intro_importance-of-open-source.md)
 * [Where are the open-source materials?](intro_sources.md)
