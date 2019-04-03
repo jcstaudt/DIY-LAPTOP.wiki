@@ -1,4 +1,4 @@
-This product is a [work-in-progress](evaluation-board-notice.md).
+This product is a [work-in-progress](Evaluation-Kit-Notice).
 
 # More capability
 
