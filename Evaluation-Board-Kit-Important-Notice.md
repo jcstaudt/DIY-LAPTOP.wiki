@@ -1,6 +1,3 @@
-Evaluation Board/Kit Important Notice
-=====================================
-
 OLIMEX Ltd provides the enclosed product(s) under the following conditions:
 
 This evaluation board/kit/module is intended for use for **ENGINEERING DEVELOPMENT, DEMONSTRATION OR EVALUATION PURPOSES ONLY** and is not considered by OLIMEX Ltd to be finished end-product fit for general consumer use.
