@@ -9,7 +9,7 @@ Hardware portions of the project are located [here](../../HARDWARE).
 More is to come in the future.
 TERES-I main board PCBs are expected be released which support other processors.
 
-## Software
+# Software
 
 Software portions of the project are located [here](../../SOFTWARE).
 This folder contains the scripts for building the official Linux image.
