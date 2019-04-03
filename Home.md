@@ -31,14 +31,14 @@ NOTE: TERES-I is currently considered an [evaluation board](web/evaluation-board
 | **Power**            | 1x 9500mAh [battery](datasheets/LiPo-Battery/JA426992P2P-Spec-Data-Sheet-3.7V-7000mAh--161201.pdf); 5V/3A input |
 | **Weight**           | 980 g (2.16 lb)                                                                                                     |
 
-## [Hardware](HARDWARE)
+## Hardware
 
 * [TERES-A64-WHITE](https://www.olimex.com/Products/DIY-Laptop/KITS/TERES-A64-WHITE)
 * [TERES-A64-BLACK](https://www.olimex.com/Products/DIY-Laptop/KITS/TERES-A64-BLACK)
 * [Spare parts](https://www.olimex.com/Products/DIY-Laptop/SPARE-PARTS)
 * [Assembling your TERES-I](web/hw_assembly.md)
 
-## [Software](SOFTWARE)
+## Software
 
 TERES-I was designed to run on Linux distributions, but may also run Android and Windows operating systems.
 The laptop's mainboard has eMMC flash loaded with Ubuntu Mate and basic programs – Internet browser, Open Office, Arduino IDE, IceStorm FPGA Verilog tools, a video player, etc.
