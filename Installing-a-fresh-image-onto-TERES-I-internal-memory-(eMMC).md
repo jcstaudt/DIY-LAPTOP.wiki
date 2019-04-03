@@ -1,6 +1,4 @@
-# Installing a fresh image onto TERES-I internal memory (eMMC)
-
-## Materials
+# Materials
 
 - TERES-I (optional: another host computer if the TERES-I is inoperable)
 - SD card writer (TERES-I has a [micro SD](glossary.md) port on the right side of the unit)
@@ -8,12 +6,12 @@
 - Stable internet connection to download the image torrent file
 - An hour or two to perform the process
 
-## Introduction
+# Introduction
 
 You may sometimes wish to update Linux on the [eMMC memory](glossary.md).
 This may be if the eMMC got corrupted, the original installation got damaged, or if there are no other means to update to the latest software releases, etc).
 
-## Procedure
+# Procedure
 
 1. Download and extract the latest image provided by Olimex.
 A download link for the torrent with the latest image is available at the **SOFTWARE** section of the product's page, found at the following links:
