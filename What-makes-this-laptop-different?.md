@@ -1,5 +1,3 @@
-# What makes this laptop different?
-
 The TERES-I laptop is a completely open source hardware and software product.
 You don't even need a purchase to access the design files.
 The CAD files and full source code are available at [GitHub](https://github.com/OLIMEX/DIY-LAPTOP) and anyone can download, modify and use them for their own needs.
