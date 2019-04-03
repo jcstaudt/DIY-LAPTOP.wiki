@@ -13,7 +13,7 @@ TERES-I is a Do-It-Yourself (DIY) Free/Open Source Hardware ([FOSH](https://wiki
 Stylish, elegant and lightweight, TERES-I is a convenient travel companion and is great for playing videos, browsing the web, or using a plethora of development suites.
 It runs Linux on 64-bit ARM64 and x86 processors.
 
-NOTE: TERES-I is currently considered an [evaluation board](web/evaluation-board-notice.md) and not yet an end-product.
+NOTE: TERES-I is currently considered an [evaluation board](Evaluation-Kit-Notice) and not yet an end-product.
 
 [Purchase your TERES-I here!](https://www.olimex.com/Products/DIY-Laptop/KITS)
 
