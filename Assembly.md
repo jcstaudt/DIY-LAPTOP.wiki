@@ -1,13 +1,11 @@
-# TERES-I Assembly
-
-## Table of Contents
+# Table of Contents
 
 * [Preparation](#preparation)
 * [Included Materials](#included-materials)
 * [Touchpad](#touchpad)
 * [Touchpad Buttons](#touchpad-buttons)
 * [Microphone](#microphone)
-* [Power Buton](#power-button)
+* [Power Button](#power-button)
 * [Mainboard](#mainboard)
 * [Cabling](#cabling)
 * [Speakers](#speakers)
@@ -17,9 +15,9 @@
 * [More Cabling](#more-cabling)
 * [Magnet](#magnet)
 * [Battery](#battery)
-* [FInal Steps](#final-steps)
+* [Final Steps](#final-steps)
 
-## Preparation
+# Preparation
 
 First, prepare a workspace with enough room and light to assemble the laptop.
 Cover the workspace with soft material to prevent scratching the laptop's plastic parts.
@@ -27,7 +25,7 @@ Ideally use a grounded electronics mat.
 Read and follow the instructions carefully and do not rush!
 Disassembling the finished unit to fix earlier mistakes is considerably harder than assembling the unit!
 
-## [Included Materials](hw_in-the-box.md)
+# [Included Materials](hw_in-the-box.md)
 
 ## Touchpad
 
