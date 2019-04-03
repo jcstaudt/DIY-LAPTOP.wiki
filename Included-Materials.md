@@ -1,5 +1,3 @@
-# What do you get in the package?
-
 With your DIY kit, you will receive:
 
 Description                          | Images
