@@ -1,5 +1,3 @@
-# Glossary
-
 | Term                                                                          | Description                           |
 |-------------------------------------------------------------------------------|---------------------------------------|
 | [eMMC](https://en.wikipedia.org/wiki/MultiMediaCard#eMMC)                     | Internal memory storage of the device |
