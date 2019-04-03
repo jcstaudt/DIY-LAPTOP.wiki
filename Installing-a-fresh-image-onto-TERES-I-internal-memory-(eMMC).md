@@ -1,14 +1,14 @@
 # Materials
 
 - TERES-I (optional: another host computer if the TERES-I is inoperable)
-- SD card writer (TERES-I has a [micro SD](glossary.md) port on the right side of the unit)
+- SD card writer (TERES-I has a [micro SD](Glossary) port on the right side of the unit)
 - Micro SD card (8GB or larger)
 - Stable internet connection to download the image torrent file
 - An hour or two to perform the process
 
 # Introduction
 
-You may sometimes wish to update Linux on the [eMMC memory](glossary.md).
+You may sometimes wish to update Linux on the [eMMC memory](Glossary).
 This may be if the eMMC got corrupted, the original installation got damaged, or if there are no other means to update to the latest software releases, etc).
 
 # Procedure
@@ -21,7 +21,7 @@ A download link for the torrent with the latest image is available at the **SOFT
 
 The download link looks like this:
 
-![Official OS Download](../images/TERES-I/software/screenshot-official-os.png "Official OS Download")
+![Official OS Download](images/TERES-I/software/screenshot-official-os.png "Official OS Download")
 
 2. Remember to extract the image from the archive.
 
@@ -61,7 +61,7 @@ Select the image that you extracted.
 Then point to the drive of the micro SD card.
 It looks like this:
 
-![Etcher Download](../images/TERES-I/software/screenshot-etcher.png "Etcher Download")
+![Etcher Download](images/TERES-I/software/screenshot-etcher.png "Etcher Download")
 
 5. Insert the micro SD card into your TERES-I and power on the laptop using the power button.
 The TERES-I will boot from the micro SD card.
